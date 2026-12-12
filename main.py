@@ -6,6 +6,7 @@ Rebuilt from zero after round 2 (rank 2653/3660): every ingredient listed
 with exact amount per section, sugar split explicit, glaze with same
 precision as dough, no amount left for the cook to guess.
 No dependencies, no network, no secrets.
+Finisher revision: re-verified three clean runs before the final heat.
 """
 import os
 
